@@ -1,9 +1,7 @@
-Delivery Management System
----------------------------
-A lightweight, zero-budget backend built with Python and Flask. This system manages the flow of food delivery from the restaurant to the customer’s doorstep using real-time driver tracking.
+# Delivery Management System
+This system manages the flow of food delivery from the restaurant to the customer’s doorstep using real-time driver tracking.
 
-Key Features
----------------------------
+# Key Features
 1. Smart Dispatch: Automatically finds the nearest available delivery boy using Redis.
 
 2. Real-time Status: Track if drivers are Available, Busy, Offline, or Suspended.
@@ -14,16 +12,14 @@ Key Features
 
 5. Order Snapshots: Saves exactly what was ordered and the price at that moment.
 
-The Tech Stack
----------------------------
-Backend: Flask (Python)
+# The Tech Stack
+```Backend: Flask (Python)
 Database: PostgreSQL
 Caching/Map: Upstash (Redis)
 Image Storage: Cloudinary
 Notifications: Firebase (FCM)
 
-Project Structure
----------------------------
+# Project Structure
 Plaintext
 delivery_management_system/
 ├── app/
@@ -35,8 +31,7 @@ delivery_management_system/
 ├── config.py            # Configuration & Env variables
 └── requirements.txt     # Python Dependencies
 
-Local Setup
----------------------------
+# Local Setup
 1. Clone the project
 Bash
 git clone https://github.com/yourusername/delivery-management-system.git
@@ -45,9 +40,10 @@ cd delivery-management-system
 2. Create a Virtual Environment
 Bash
 python -m venv venv
-# Activate it:
-# Windows: venv\Scripts\activate
-# Mac/Linux: source venv/bin/activate
+
+Activate it:
+Windows: venv\Scripts\activate
+Mac/Linux: source venv/bin/activate
 
 3. Install Dependencies
 Bash
@@ -67,8 +63,7 @@ Bash
 python run.py
 The server will start at http://127.0.0.1:5000.
 
-Use Cases
----------------------------
+# Use Cases
 Restaurants: Send order details to the system via API.
 
 Drivers: Update GPS location and accept/reject incoming delivery pings.
